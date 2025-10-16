@@ -1,0 +1,18 @@
+body {
+  background-color: black;
+  color: white;
+  font-family: monospace;
+  font-size: 24px;
+  text-align: center;
+  padding-top: 50px;
+}
+
+h2 {
+  margin-bottom: 30px;
+  color: gold;
+  text-shadow: 0 0 10px gold;
+}
+
+#stars {
+  line-height: 1.5;
+}
